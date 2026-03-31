@@ -1448,6 +1448,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
   - [Monish VR](https://github.com/Monish-VR)
   - [Mridul Birla](https://github.com/Mridulbirla13)
   - [Mrinaal Arora](https://github.com/aroramrinaal)
+  - [Mrinal Kadam](https://github.com/mrinal97-tech)
   - [Mrkarstrom](https://github.com/mrkarstrom)
   - [Mrutunjay Singh](https://github.com/Mrityunjay1)
   - [Msizi Mthembu](https://github.com/msizi5-eth)
